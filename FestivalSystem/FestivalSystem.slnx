@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="FestivalSystem.Business/FestivalSystem.Business.csproj" />
-  <Project Path="FestivalSystem.ConsoleApp/FestivalSystem.ConsoleApp.csproj" />
-  <Project Path="FestivalSystem.DataAccess/FestivalSystem.DataAccess.csproj" />
-</Solution>
