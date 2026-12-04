@@ -1,0 +1,13 @@
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\FestivalSystem.DataAccess.csproj.AssemblyReference.cache
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\FestivalSystem.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\FestivalSystem.DataAccess.AssemblyInfoInputs.cache
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\FestivalSystem.DataAccess.AssemblyInfo.cs
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\FestivalSystem.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\bin\Debug\net10.0\FestivalSystem.DataAccess.deps.json
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\bin\Debug\net10.0\FestivalSystem.DataAccess.dll
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\bin\Debug\net10.0\FestivalSystem.DataAccess.pdb
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\FestivalSystem.DataAccess.dll
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\refint\FestivalSystem.DataAccess.dll
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\FestivalSystem.DataAccess.pdb
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\ref\FestivalSystem.DataAccess.dll
+C:\Users\denny\source\repos\FestivalSystem\FestivalSystem.DataAccess\obj\Debug\net10.0\Festival.6584D0C9.Up2Date
